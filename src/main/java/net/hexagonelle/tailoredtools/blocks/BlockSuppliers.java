@@ -14,16 +14,4 @@ public class BlockSuppliers {
 		return new Block(BlockBehaviour.Properties.copy(Blocks.STONE));
 	}
 
-	public static <T extends Animal> BabySluiceBlock createBabySluiceBlock(EntityType<T> animal){
-		return new BabySluiceBlock(animal, BlockBehaviour.Properties.copy(Blocks.STONE));
-	}
-	public static <T extends Animal> AdultStepBlock createAdultStepBlock(EntityType<T> animal){
-		return new AdultStepBlock(
-			animal,
-			BlockBehaviour.Properties
-				.copy(Blocks.STONE)
-				.jumpFactor(AdultStepBlock.jumpMultiplier)
-		);
-	}
-
 }

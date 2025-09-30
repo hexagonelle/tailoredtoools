@@ -24,19 +24,4 @@ public class BlockRegistry {
 	// Creates a hashmap so that we can refer to a RegistryObject by a string
 	public static final HashMap<String, RegistryObject<Block>> BLOCK_MAP = new HashMap<>();
 
-	static {
-		registerBlockWithItemWithModTab(
-			"baby_cow_sluice",
-			() -> BlockSuppliers.createBabySluiceBlock(EntityType.COW),
-			"animal_sluices_tab");
-		registerBlockWithItemWithModTab(
-			"baby_sheep_sluice",
-			() -> BlockSuppliers.createBabySluiceBlock(EntityType.SHEEP),
-			"animal_sluices_tab");
-		registerBlockWithItemWithModTab(
-			"adult_cow_step",
-			() -> BlockSuppliers.createAdultStepBlock(EntityType.COW),
-			"animal_sluices_tab");
-	}
-
 }

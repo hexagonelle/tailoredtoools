@@ -2,6 +2,7 @@ package net.hexagonelle.tailoredtools.items;
 
 import net.minecraft.core.registries.Registries;
 import net.minecraft.world.item.Item;
+import net.minecraft.world.item.Tiers;
 import net.minecraftforge.eventbus.api.IEventBus;
 import net.minecraftforge.registries.DeferredRegister;
 import net.minecraftforge.registries.RegistryObject;
@@ -10,6 +11,7 @@ import java.util.HashMap;
 
 import static net.hexagonelle.tailoredtools.Constants.*;
 import static net.hexagonelle.tailoredtools.items.ItemRegisterMethods.*;
+import static net.hexagonelle.tailoredtools.items.ItemSuppliers.*;
 
 public class ItemRegistry {
 
@@ -26,6 +28,10 @@ public class ItemRegistry {
 	static{
 
 		registerItem("example_item", ItemSuppliers::simpleItem);
+		registerItemWithModTab("iron_pickaxe",
+			() -> createModPickaxeItem(Tiers.IRON,1,2.8F),
+			"tailoredtools_tab"
+		);
 
 	}
 

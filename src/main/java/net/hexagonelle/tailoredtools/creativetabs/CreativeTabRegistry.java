@@ -33,9 +33,9 @@ public class CreativeTabRegistry {
 
 	static {
 		registerCreativeTab(
-			"animal_sluices_tab",
+			"tailoredtools_tab",
 			() -> CreativeTabSuppliers.createCreativeTab(
-				"animal_sluices_tab",
+				"tailoredtools_tab",
 				ItemRegistry.ITEM_MAP.get("example_item")
 			)
 		);
