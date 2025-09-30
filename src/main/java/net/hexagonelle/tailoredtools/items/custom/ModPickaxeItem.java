@@ -19,7 +19,7 @@ public class ModPickaxeItem extends DiggerItem {
 	}
 
 	public boolean canPerformAction(ItemStack stack, ToolAction toolAction) {
-			return ToolActions.DEFAULT_PICKAXE_ACTIONS.contains(toolAction);
+		return ToolActions.DEFAULT_PICKAXE_ACTIONS.contains(toolAction);
 	}
 
 	@Override
@@ -53,11 +53,11 @@ public class ModPickaxeItem extends DiggerItem {
 	}
 
 	@Override
-	public boolean isCorrectToolForDrops(ItemStack stack, BlockState state) {
-		if (stack.getDamageValue() == stack.getMaxDamage() - 1){
-			return false;
+	public float getDestroySpeed(ItemStack pStack, BlockState pState) {
+		if (pStack.getDamageValue() == pStack.getMaxDamage() - 1){
+			return 0.25F;
 		}
-		return state.is(BlockTags.MINEABLE_WITH_PICKAXE) && TierSortingRegistry.isCorrectTierForDrops(this.getTier(), state);
+		return pState.is(BlockTags.MINEABLE_WITH_PICKAXE) ? this.speed : 1.0F;
 	}
 
 }
